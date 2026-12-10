@@ -2,11 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import {
-  ChevronDown,
-  ArrowUpRight,
-  LayoutGrid,
-} from "lucide-react";
+import { ChevronDown, ArrowUpRight, LayoutGrid } from "lucide-react";
 
 import navigation from "@/data/navigation";
 import categories from "@/data/categories";
@@ -44,9 +40,7 @@ export default function DesktopNavigation({ pathname }) {
                 aria-controls="category-mega-menu"
                 onClick={() => setOpen((prev) => !prev)}
                 className={`relative flex items-center gap-2 whitespace-nowrap bg-transparent py-4 text-sm font-medium transition-colors duration-300 hover:text-[#94723e] ${
-                  open || isCategoryActive
-                    ? "text-[#94723e]"
-                    : "text-[#10243A]"
+                  open || isCategoryActive ? "text-[#94723e]" : "text-[#10243A]"
                 } ${
                   isCategoryActive
                     ? "after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:bg-[#C7A66A]"
@@ -54,9 +48,7 @@ export default function DesktopNavigation({ pathname }) {
                 }`}
               >
                 <LayoutGrid size={17} strokeWidth={1.8} />
-
                 Categories
-
                 <ChevronDown
                   size={15}
                   strokeWidth={1.8}
@@ -90,7 +82,6 @@ export default function DesktopNavigation({ pathname }) {
                       className="group flex items-center gap-2 text-sm font-semibold text-[#244B67] transition-colors hover:text-[#94723e]"
                     >
                       All Categories
-
                       <ArrowUpRight
                         size={16}
                         className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"

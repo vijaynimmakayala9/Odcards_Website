@@ -136,7 +136,9 @@ export default function Header() {
           </Link>
         </div>
       </div>
+      
       <DesktopNavigation pathname={pathname} />
+
       {open && (
         <MobileNavigation close={() => setOpen(false)} pathname={pathname} />
       )}

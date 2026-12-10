@@ -10,7 +10,9 @@ export default function BrandLoader() {
       clearTimeout(remove);
     };
   }, []);
+  
   if (phase === "done") return null;
+
   return (
     <div
       role="status"

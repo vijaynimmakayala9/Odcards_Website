@@ -14,7 +14,9 @@ export const metadata = {
   },
 };
 export default function Layout({ children }) {
+
   return (
+
     <html lang="en" className="scroll-smooth">
       <body className="bg-[#F7F5F0] text-[#202A32] font-sans antialiased">
         <StoreProvider>
@@ -25,5 +27,6 @@ export default function Layout({ children }) {
         </StoreProvider>
       </body>
     </html>
+    
   );
 }
